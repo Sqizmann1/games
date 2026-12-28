@@ -6,9 +6,9 @@ async function loadStats() {
   const stats = document.getElementById('stats');
   stats.innerHTML = '';
   const items = [
-    ['Ігор', s.games_count],
-    ['Годин', s.total_hours],
-    ['Сер. оцінка', s.avg_rating],
+    ['Ігор', s.total.games_count],
+    ['Годин', s.total.total_hours],
+    ['Сер. оцінка', s.total.avg_rating],
   ];
   items.forEach(([label, value]) => {
     const card = document.createElement('div');
